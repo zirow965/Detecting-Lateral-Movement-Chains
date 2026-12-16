@@ -1,0 +1,7 @@
+[package]
+name = "lmchains_synthetic"
+version = "0.1.0"
+edition = "2024"
+description = "CCS 501: detecting lateral movement login chains in synthetic authentication logs, brute force DFS vs DP with a sorted deque."
+
+[dependencies]
